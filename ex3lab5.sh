@@ -17,3 +17,4 @@ cat /etc/hosts | while read -r ip nume rest; do
 
     verifica_ip "$nume" "$ip" "8.8.8.8"
 done
+echo "Modificat de Delia"
